@@ -8,7 +8,7 @@
 ```bash
 python -m pip install .
 python -m unittest discover -s tests -v
-python -m algo_lab.benchmark
+python -m lab4.benchmark
 ```
 
 ## Пример использования
